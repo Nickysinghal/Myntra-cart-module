@@ -1,0 +1,41 @@
+*{
+    padding: 0;margin: 0;
+}
+header {
+  display: flex;
+  background-color: #ffffff;
+  height: 80px;
+  justify-content: normal;
+  align-items: center;
+  border-bottom: 1px solid #b6b1b1;
+}
+.myntra_home {
+  height: 45px;
+}
+.logo_container {
+  margin-left: 4%;
+}
+
+.nav_bar {
+  min-width: 500px;
+}
+
+main {
+  height: 422px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  padding: 40px;
+  background-color: rgb(251 229 243)
+}
+
+.add-item-container{
+    border: 1px solid rgb(188, 181, 181);
+    padding: 30px 100px;
+    border-radius: 2px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}

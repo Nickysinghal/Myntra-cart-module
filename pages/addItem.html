@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/additem.css">
+
+    <title>Add Item</title>
+</head>
+<body>
+    <header>
+        <div class="logo_container">
+            <a href="#"><img class="myntra_home" src="../images/myntra_logo.webp" alt="Myntra Home"></a>
+        </div>
+        <nav class="nav_bar">
+            Admin Dashboard
+        </nav>
+    </header>
+    <main>
+        <div class="add-item-container">
+            <div class="add-item-heading">Enter Item Details</div>
+            <div class="item-id">
+                <label for="">ID</label>
+                <input type="number" id="id">
+            </div>
+            
+            <div class="item-name">
+                <label for="name">Name</label>
+                <input type="text" id="name">
+            </div>
+            <div class="company">
+                <label for="company">Company</label>
+                <input type="text" name="" id="company">
+            </div>
+            <div class="original-price">
+                <label for="orig-price">Original Price</label>
+                <input type="text" id="orig-price">
+            </div>
+            <div class="discount">
+                <label for="">Discount Perentage</label>
+                <input type="number" name="" id="discount-per" step="0.01" min="0" max="99">
+            </div>
+            <div class="return-period">
+                <label for="">Return Period</label>
+                <input type="number" min="0" max="30">
+            </div>
+            <!-- <div class="delivery">
+                <label for="">Delivery</label>
+            </div> -->
+            <div class="rating">
+                <div class="stars">
+                    <label for="Stars">Stars</label>
+                    <input type="number" min="0" max="5" step="0.1">
+                </div>
+                <div class="reviews">
+                    <label for="">Reviews</label>
+                    <input type="number">
+                </div>
+            </div>
+            <div class="add-image">
+                <label for="">image</label>
+                <!-- <input type="file" id="image" name="image" accept="image/*"> -->
+                <input type="text">
+            </div>
+            
+
+            <button class="addItem-btn" onClick="addItem();">Add</button>
+        </div>
+    </main>
+    <footer>
+
+    </footer>
+    <script src="../data/items.js"></script>
+    <script src="../scripts/addItem.js"></script>
+</body>
+</html>
