@@ -18,7 +18,6 @@ A Myntra-inspired shopping cart built using **HTML, CSS, and Vanilla JavaScript*
 
 ## Concepts Used
 - DOM manipulation
-- Event handling
 - JavaScript arrays and objects
 - LocalStorage for state persistence
 - Dynamic UI updates
