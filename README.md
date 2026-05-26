@@ -21,7 +21,38 @@ A Myntra-inspired shopping cart built using **HTML, CSS, and Vanilla JavaScript*
 - JavaScript arrays and objects
 - LocalStorage for state persistence
 - Dynamic UI updates
+---
+## Project Structure
 
+```
+MyntraClone/
+│── index.html
+│── css/
+│   ├── index.css
+│   ├── bag.css
+│   ├── additem.css
+│
+│── data/
+│   ├── items.js
+│
+│── images/
+│
+│── pages/
+│   ├── bag.html
+│   ├── addItem.html
+│   ├── admin.html
+│
+│── scripts/
+│   ├── index.js
+│   ├── bag.js
+│   ├── addItem.js
+```
+
+---
+## 🌐 Live Demo
+
+🔗 [[View Project Live](https://myntra-cart-module.vercel.app/)]
+---
 ## How to Run
 1. Clone the repository  
    `git clone https://github.com/your-username/Myntra-cart-module.git`
